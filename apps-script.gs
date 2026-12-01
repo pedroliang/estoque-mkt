@@ -23,7 +23,7 @@ var MKT_CHUNK = 40000;          // caracteres por célula (limite Google = 50.00
 // Para criar ou trocar uma senha: edite usuário/senha em mktGerarHash (fim do
 // arquivo), execute essa função, copie o hash do log e cole aqui.
 var MKT_USERS = {
-  userint: "95366d946e0f8d551b692bf4f2d34437cc11e0f73ce009349cfc78fe3b5787af",
+  user64: "6a20f69d631cbf241ca94c66c15c31886a4e41575630d42d03148dee094a5ac5",
   adm: "b3993d5984f5f4b9745543e36ddef81d8b02d9e0c5266f51e3d250d5d7b83cea",
   Silvia: "99b220a978cb77c52940e97b7cd2fe4aeaf01b7a82b57fe90a94a5989f86d7cf",
   Givaldo: "03c136766e7acc351a34ab94d8a6b44da81c3d61d85cd27eb837d3d0b89673d8",
