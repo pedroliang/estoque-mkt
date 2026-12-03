@@ -24,7 +24,7 @@ var MKT_CHUNK = 40000;          // caracteres por célula (limite Google = 50.00
 // arquivo), execute essa função, copie o hash do log e cole aqui.
 var MKT_USERS = {
   user64: "337aa954f286e23357c03ebd6fedb62d8e0077c088f9594bde8b546d28bcae21",
-  adm: "b3993d5984f5f4b9745543e36ddef81d8b02d9e0c5266f51e3d250d5d7b83cea"
+  adm: "d1aa472387b778f78801bf4f256efca924e38283e82967fe3e019237b638ee71"
 };
 var MKT_PRES_KEY = "mktPresence"; // chave do cache com as sessões abertas
 var MKT_PRES_TTL = 90000;         // ms sem sinal até a sessão sair da lista
