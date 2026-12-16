@@ -25,7 +25,7 @@ var MKT_CHUNK = 40000;          // caracteres por célula (limite Google = 50.00
 var MKT_USERS = {
   user64: "337aa954f286e23357c03ebd6fedb62d8e0077c088f9594bde8b546d28bcae21",
   adm: "d1aa472387b778f78801bf4f256efca924e38283e82967fe3e019237b638ee71",
-  Gustavo: "COLE_AQUI_O_HASH_DO_GUSTAVO" // gere com mktGerarHash e cole o hash entre as aspas
+  Gustavo: "98909f46d9a4d23186f80c96fcf5a61972f7c0ef95b26d38f1b411f5654ce561"
 };
 var MKT_PRES_KEY = "mktPresence"; // chave do cache com as sessões abertas
 var MKT_PRES_TTL = 90000;         // ms sem sinal até a sessão sair da lista
