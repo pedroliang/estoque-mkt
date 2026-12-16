@@ -24,7 +24,8 @@ var MKT_CHUNK = 40000;          // caracteres por célula (limite Google = 50.00
 // arquivo), execute essa função, copie o hash do log e cole aqui.
 var MKT_USERS = {
   user64: "337aa954f286e23357c03ebd6fedb62d8e0077c088f9594bde8b546d28bcae21",
-  adm: "d1aa472387b778f78801bf4f256efca924e38283e82967fe3e019237b638ee71"
+  adm: "d1aa472387b778f78801bf4f256efca924e38283e82967fe3e019237b638ee71",
+  Gustavo: "COLE_AQUI_O_HASH_DO_GUSTAVO" // gere com mktGerarHash e cole o hash entre as aspas
 };
 var MKT_PRES_KEY = "mktPresence"; // chave do cache com as sessões abertas
 var MKT_PRES_TTL = 90000;         // ms sem sinal até a sessão sair da lista
@@ -624,6 +625,6 @@ function sepSetup() {
 // ===== SENHAS =====
 // Execute no editor do Apps Script e veja o hash em "Registro de execução".
 function mktGerarHash() {
-  var usuario = "novo_usuario", senha = "nova_senha";
+  var usuario = "Gustavo", senha = "nova_senha"; // depois de gerar, volte a senha para "nova_senha"
   Logger.log(usuario + ": " + mktPassHash_(usuario, senha));
 }
